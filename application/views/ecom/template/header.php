@@ -21,7 +21,7 @@
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-2" aria-label="Eighth navbar example">
         <div class="container">
-            <a class="navbar-brand" href="#">Title</a>
+            <a class="navbar-brand" href="#">PetShop</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsExample07" aria-controls="navbarsExample07" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -29,7 +29,7 @@
             <div class="collapse navbar-collapse" id="navbarsExample07">
                 <ul class="navbar-nav me-auto mb-2 mb-lg-0">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        <a class="nav-link active" aria-current="page" href="<?= base_url() ?>">Home</a>
                     </li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Kategori</a>
@@ -44,19 +44,20 @@
                     <input class="form-control" type="search" placeholder="Search" aria-label="Search">
                 </form>
 
-                <?php if ($this->session->has_userdata('pelanggan_login')) : ?>
+                    <?php if ($this->session->has_userdata('pelanggan_login')) : ?>
                     <div class="text-end">
-                        <a href="<?= base_url('profil') ?>" class="btn btn-outline-light me-2">Profil</a>
-                        <a href="<?= base_url('keranjang') ?>" class="btn btn-outline-light me-2">Kerajang</a>
+                        <a href="<?= base_url('profil') ?>" class="btn btn-outline-light me-2 ">Profil</a>
+                        <a href="<?= base_url('pesanan') ?>" class="btn btn-outline-light me-2 ">Pesanan</a>
+                        <a href="<?= base_url('keranjang') ?>" class="btn btn-outline-light me-2 ">Keranjang</a>
                         <a href="<?= base_url('logout') ?>" class="btn btn-danger">Logout</a>
                     </div>
-                <?php else : ?>
+                    <?php else : ?>
                     <div class="text-end">
-                        <a href="<?= base_url('login') ?>" class="btn btn-outline-light me-2">Login</a>
+                        <a href="<?= base_url('login') ?>" class="btn btn-outline-light me-2 ">Login</a>
                         <a href="<?= base_url('register') ?>" class="btn btn-warning">Register</a>
                     </div>
-                <?php endif ?>
-
+                    <?php endif ?>
+                
             </div>
         </div>
     </nav>
